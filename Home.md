@@ -1,4 +1,4 @@
-# Welcome to the GhostCat BackEnd
+# Welcome to the GhostCat Wiki
 
 ## Index
 * [Overview of components and architecture]
