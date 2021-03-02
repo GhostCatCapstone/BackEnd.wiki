@@ -1,5 +1,6 @@
-Welcome to the GhostCat BackEnd wiki!
+# Welcome to the GhostCat BackEnd
 
-Here is all the documentation available for this project:
+## Index
 * [Overview of components and architecture]
 * [Instructions on creating and invoking a lambda]
+* [Making Changes: from Editing Code to Live on the Web]
