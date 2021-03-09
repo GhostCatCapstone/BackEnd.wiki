@@ -1,6 +1,7 @@
 # Welcome to the GhostCat Wiki
 
 ## Index
-* [Overview of components and architecture]
+* [Overview of components and architecture] 
 * [Instructions on creating and invoking a lambda]
 * [Making Changes: from Editing Code to Live on the Web]
+* [Front End] https://docs.google.com/document/d/1o-OHzJXRQL-AXppV3OAePYFPz2AMxnM1NYOkA3l8aeQ/edit?usp=sharing
